@@ -82,7 +82,7 @@
             $itfNormalCiudad = "<span class='bold'>MILAGROS YESENIA MIRANDA ZAVALA</span>, con DNI N° 44550672, y/o <span class='bold'>ESTELA ALVARADO QUICAÑO</span>, con DNI N° 29351939, y/o <span class='bold'>JOSE MARTIN CHUMAN CASTILLO</span>, con DNI N° 18071209";
             $oficinaRegistral = "HUARAZ";
             $zonaRegistral = "ZONA REGISTRAL VII SEDE HUARAZ";
-            $apoderadosRegistral = "la Sr(a). <span class='bold'>ESTELA ALVARADO QUICAÑO</span>, identificada con DNI N° 29351939, <span class='bold'>YOEL RENZO RIVERA AGUEDO</span>, identificado con DNI N° 76009352, y/o a __________________________________________ con DNI N° __________________________________________";
+            $apoderadosRegistral = "la Sra. <span class='bold'>ESTELA ALVARADO QUICAÑO</span>, identificada con DNI N° 29351939, <span class='bold'>YOEL RENZO RIVERA AGUEDO</span>, identificado con DNI N° 76009352, y/o a __________________________________________ con DNI N° __________________________________________";
             $apoderadosAAP = "la Sr(a). <span class='bold'>ESTELA ALVARADO QUICAÑO</span>, identificada con DNI N° 29351939, <span class='bold'>YOEL RENZO RIVERA AGUEDO</span>, identificado con DNI N° 76009352, y/o a __________________________________________ con DNI N° __________________________________________";
 
         } elseif ($ciudadEvaluada === 'BARRANCA') {
