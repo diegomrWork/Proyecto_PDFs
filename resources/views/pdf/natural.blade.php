@@ -99,7 +99,7 @@
             $apoderadosAAP = "<span class='bold'>SUSANA PATRICIA ALCANTARA AMBROSIO</span>, identificada con DNI 41317425, y/o a <span class='bold'>LEIDA MALCA ROMERO</span> identificada con DNI N° 47393731, y/o a __________________________________________ con DNI N° __________________________________________";
             
         } elseif ($ciudadEvaluada === 'JAÉN') {
-            $itfNormalCiudad = "<span class='bold'>MILAGROS YESENIA MIRANDA ZAVALA</span>, con DNI N° 44550672, y/o <span class='bold'>WILLER WILLIAM MEGO MONTES</span>, con DNI N° 43809537, y/o <span class='bold'>MARGARITA RAFAELA NECIOSUP ALVAREZ</span>, con DNI N° 17911510";
+            $itfNormalCiudad = "<span class='bold'>MILAGROS YESENIA MIRANDA ZAVALA</span>, con DNI N° 44550672, y/o <span class='bold'>al Sr. WILLER WILLIAM MEGO MONTES</span>, con DNI N° 43809537, y/o <span class='bold'>MARGARITA RAFAELA NECIOSUP ALVAREZ</span>, con DNI N° 17911510";
             $oficinaRegistral = "CAJAMARCA";
             $zonaRegistral = "ZONA REGISTRAL II SEDE CHICLAYO";
             $apoderadosRegistral = "la Srta. <span class='bold'>SANDRA HITAMAR GARCIA NEIRA</span>, identificado con DNI 71218453, y/o a __________________________________________ con DNI N° __________________________________________";
