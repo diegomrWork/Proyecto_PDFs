@@ -74,8 +74,8 @@
             $itfNormalCiudad = "<span class='bold'>MILAGROS YESENIA MIRANDA ZAVALA</span>, con DNI N° 44550672, y/o <span class='bold'>JOSE MARTIN CHUMAN CASTILLO</span>, con DNI N° 18071209";
             $oficinaRegistral = "CHIMBOTE";
             $zonaRegistral = "ZONA REGISTRAL VII SEDE CHIMBOTE";
-            $apoderadosRegistral = "la Srta. <span class='bold'>ELIZETH NUÑUVERO COTRINA</span> identificada con DNI N° 45712400, y/o a __________________________________________ con DNI N° __________________________________________";
-            $apoderadosAAP = "la Srta. <span class='bold'>ELIZETH NUÑUVERO COTRINA</span> identificada con DNI N° 45712400, y/o a __________________________________________ con DNI N° __________________________________________";
+            $apoderadosRegistral = "la Srta. <span class='bold'>ELIZETH NUÑUVERO COTRINA</span> identificada con DNI N° 45712400, y/o <span class='bold'>LENNON RENILDO DURAN SARMIENTO</span> identificado con DNI N° 75532043, y/o a __________________________________________ con DNI N° __________________________________________";
+            $apoderadosAAP = "la Srta. <span class='bold'>ELIZETH NUÑUVERO COTRINA</span> identificada con DNI N° 45712400, y/o <span class='bold'>LENNON RENILDO DURAN SARMIENTO</span> identificado con DNI N° 75532043, y/o a __________________________________________ con DNI N° __________________________________________";
 
         } elseif ($ciudadEvaluada === 'HUARAZ') {
             $itfNormalCiudad = "<span class='bold'>MILAGROS YESENIA MIRANDA ZAVALA</span>, con DNI N° 44550672, y/o <span class='bold'>ESTELA ALVARADO QUICAÑO</span>, con DNI N° 29351939, y/o <span class='bold'>JOSE MARTIN CHUMAN CASTILLO</span>, con DNI N° 18071209";
